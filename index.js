@@ -84,6 +84,12 @@ app.all('/add', (req, res) => {
     res.redirect("/www/addServer");
 });
 
+app.get("/config", (req,res) => {
+    res.json({
+        PingInterval: 10
+    });
+})
+
 // Start server
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
