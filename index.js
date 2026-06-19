@@ -86,7 +86,7 @@ app.all('/add', (req, res) => {
 
 app.get("/config", (req,res) => {
     res.json({
-        PingInterval: 10
+        PingInterval: 5
     });
 })
 
